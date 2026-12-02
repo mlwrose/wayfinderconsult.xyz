@@ -172,6 +172,13 @@ h2{font-weight:800;font-stretch:118%;font-size:clamp(28px,3vw,40px);letter-spaci
 
 .prose p{margin:0 0 18px;max-width:60ch}
 .clients{color:var(--muted)}
+.prose .hook{font-size:clamp(20px,1.8vw,24px);line-height:1.35;font-weight:600;max-width:52ch}
+.prose .pains{font-style:italic}
+.builds{list-style:none;margin:0 0 22px;padding:0;max-width:60ch}
+.builds li{padding:12px 0 12px 22px;position:relative;border-bottom:1px solid color-mix(in srgb,var(--rule) 25%,transparent)}
+.builds li:first-child{border-top:1px solid color-mix(in srgb,var(--rule) 25%,transparent)}
+.builds li::before{content:"";position:absolute;left:0;top:22px;width:9px;height:9px;background:var(--brass)}
+.builds strong{font-weight:700}
 
 .contact h2{margin-bottom:28px}
 .mail{display:inline-block;font-weight:850;font-stretch:112%;font-size:clamp(28px,5.4vw,80px);letter-spacing:-.035em;line-height:1;text-decoration:none;border-bottom:3px solid var(--brass);padding-bottom:6px;word-break:break-word}
@@ -441,7 +448,17 @@ footer{border-top:1px solid var(--rule);padding-block:24px 32px;display:flex;fle
   <section id="bootcamps" class="split">
     <h2 data-nl="AI-bootcamps">AI bootcamps</h2>
     <div class="prose">
-      <p data-nl="Praktische sessies voor marketing- en creatieteams. Eén of twee dagen, opgebouwd rond je eigen briefings, met tools die je maandag nog steeds gebruikt.">Hands-on sessions for marketing and creative teams. One or two days, built around your own briefs, using tools you’ll still be using on Monday.</p>
+      <p class="hook" data-nl="Iedereen heeft nu dezelfde AI-tools, dus het meeste AI-werk ziet er hetzelfde uit. Een goede camera maakt je nog geen fotograaf. Deze bootcamps leren het deel dat de tools niet kunnen: het oog, het systeem en de briefing die de output bruikbaar maken.">Everyone has the same AI tools now, so most AI work looks the same. A good camera doesn’t make you a photographer. These bootcamps teach the part the tools can’t: the eye, the system and the brief that make the output worth using.</p>
+      <p class="pains" data-nl="Herkenbaar? “Onze AI-beelden zien er nog steeds uit als AI.” “We hebben de licenties, maar na week twee gebruikt niemand ze meer.” “We weten niet waar het ons echt tijd bespaart.”">Sound familiar? “Our AI stuff still looks like AI.” “We’ve got the licences, but nobody uses them after week two.” “We don’t know where it actually saves us time.”</p>
+      <p data-nl="In één of twee dagen, op jullie eigen briefings, bouwt je team:">In one or two days, working on your own briefs, your team builds:</p>
+      <ul class="builds">
+        <li data-nl="&lt;strong&gt;Een werkend creatief systeem:&lt;/strong&gt; strateeg, art director, copywriter en eindredacteur, elk als set prompts en skills die je team zelf draait"><strong>A working creative system:</strong> strategist, art director, copywriter and editor, each one a set of prompts and skills your team runs itself</li>
+        <li data-nl="&lt;strong&gt;On-brand werk dat niet naar AI ruikt:&lt;/strong&gt; jullie tone of voice en jullie product, consistent in elk beeld, elke video en elke caption"><strong>On-brand work that doesn’t look like AI:</strong> your tone of voice and your product, consistent across every image, video and caption</li>
+        <li data-nl="&lt;strong&gt;Een helder beeld&lt;/strong&gt; van waar AI zijn geld waard is in jullie workflow, en waar niet"><strong>A clear map</strong> of where AI earns its keep in your workflow, and where it doesn’t</li>
+      </ul>
+      <p data-nl="Je team vertrekt met het systeem ingericht in jullie eigen Claude of ChatGPT en getraind op jullie merk, zodat het ook bij de volgende briefing helpt en niet alleen op de dag zelf.">They leave with the system set up in your own Claude or ChatGPT and trained on your brand, so it still helps on the next brief and not just on the day.</p>
+      <p class="clients" data-nl="Gegeven door Matthew Rose, merkstrateeg die dagelijks in-house AI-creatietools bouwt. Zijn solo gemaakte AI-commercial eindigde bij ElevenLabs in de top 100, uit bijna 1.500 inzendingen.">Run by Matthew Rose, a brand strategist who builds AI creative tools in-house every day. His solo AI ad made ElevenLabs’ top 100 out of nearly 1,500 entries.</p>
+      <p data-nl="Magie is het niet. Je team moet het werk nog steeds doen, maar vertrekt met het systeem om het te doen. De tools veranderen elke week. Het denken achter goed werk niet, en dat is wat deze bootcamp leert.">There’s no magic here. Your team still has to do the work, but they’ll leave with the system to do it. The tools change every week. The thinking behind good work doesn’t, and that’s what this teaches.</p>
       <a class="btn" href="#contact" data-interest="AI bootcamp" data-nl="Vraag een bootcamp aan">Ask about a bootcamp</a>
     </div>
   </section>
